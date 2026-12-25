@@ -1,0 +1,87 @@
+test_confirmed_booking_stores_discounted_amount (test_requirement_04.RequirementRF04Tests.test_confirmed_booking_stores_discounted_amount) ... FAIL
+test_discount_above_threshold (test_requirement_04.RequirementRF04Tests.test_discount_above_threshold) ... FAIL
+test_discount_at_threshold (test_requirement_04.RequirementRF04Tests.test_discount_at_threshold) ... FAIL
+test_discount_for_express_delivery (test_requirement_04.RequirementRF04Tests.test_discount_for_express_delivery) ... FAIL
+test_discount_for_south_zone (test_requirement_04.RequirementRF04Tests.test_discount_for_south_zone) ... FAIL
+test_discount_rounding_down (test_requirement_04.RequirementRF04Tests.test_discount_rounding_down) ... FAIL
+test_invalid_weight_still_rejected (test_requirement_04.RequirementRF04Tests.test_invalid_weight_still_rejected) ... ok
+test_new_booking_uses_updated_tariff_and_discount (test_requirement_04.RequirementRF04Tests.test_new_booking_uses_updated_tariff_and_discount) ... FAIL
+test_no_discount_below_threshold (test_requirement_04.RequirementRF04Tests.test_no_discount_below_threshold) ... ok
+test_receipt_preserves_discount_after_tariff_update (test_requirement_04.RequirementRF04Tests.test_receipt_preserves_discount_after_tariff_update) ... FAIL
+
+======================================================================
+FAIL: test_confirmed_booking_stores_discounted_amount (test_requirement_04.RequirementRF04Tests.test_confirmed_booking_stores_discounted_amount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 36, in test_confirmed_booking_stores_discounted_amount
+    self.assertEqual(order["amount"], 900)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1000 != 900
+
+======================================================================
+FAIL: test_discount_above_threshold (test_requirement_04.RequirementRF04Tests.test_discount_above_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 19, in test_discount_above_threshold
+    self.assertEqual(result, 990)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 1100 != 990
+
+======================================================================
+FAIL: test_discount_at_threshold (test_requirement_04.RequirementRF04Tests.test_discount_at_threshold)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 15, in test_discount_at_threshold
+    self.assertEqual(result, 900)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 1000 != 900
+
+======================================================================
+FAIL: test_discount_for_express_delivery (test_requirement_04.RequirementRF04Tests.test_discount_for_express_delivery)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 23, in test_discount_for_express_delivery
+    self.assertEqual(result, 1800)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+AssertionError: 2000 != 1800
+
+======================================================================
+FAIL: test_discount_for_south_zone (test_requirement_04.RequirementRF04Tests.test_discount_for_south_zone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 27, in test_discount_for_south_zone
+    self.assertEqual(result, 720)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 800 != 720
+
+======================================================================
+FAIL: test_discount_rounding_down (test_requirement_04.RequirementRF04Tests.test_discount_rounding_down)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 32, in test_discount_rounding_down
+    self.assertEqual(result, 980)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+AssertionError: 1089 != 980
+
+======================================================================
+FAIL: test_new_booking_uses_updated_tariff_and_discount (test_requirement_04.RequirementRF04Tests.test_new_booking_uses_updated_tariff_and_discount)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 48, in test_new_booking_uses_updated_tariff_and_discount
+    self.assertEqual(order["amount"], 1350)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1500 != 1350
+
+======================================================================
+FAIL: test_receipt_preserves_discount_after_tariff_update (test_requirement_04.RequirementRF04Tests.test_receipt_preserves_discount_after_tariff_update)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_requirement_04.py", line 40, in test_receipt_preserves_discount_after_tariff_update
+    self.assertEqual(order["amount"], 900)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1000 != 900
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.003s
+
+FAILED (failures=8)
