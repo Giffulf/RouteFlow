@@ -1,0 +1,6 @@
+test_incident_02_stale_quote_after_tariff_update (test_incident_02.IncidentRF02Tests.test_incident_02_stale_quote_after_tariff_update) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
