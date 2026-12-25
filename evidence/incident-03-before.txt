@@ -1,0 +1,22 @@
+test_incident_03_receipt_amount_changes_after_tariff_update (test_incident_03.IncidentRF03Tests.test_incident_03_receipt_amount_changes_after_tariff_update) ... FAIL
+
+======================================================================
+FAIL: test_incident_03_receipt_amount_changes_after_tariff_update (test_incident_03.IncidentRF03Tests.test_incident_03_receipt_amount_changes_after_tariff_update)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_incident_03.py", line 27, in test_incident_03_receipt_amount_changes_after_tariff_update
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        receipt["amount"],
+        ^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        "� �� ��������������� �� ������ ������ 150",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: 300 != 200 : ��������� � ��������� ������ ���������� 200 (������������� ��� �������������), � �� ��������������� �� ������ ������ 150
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
