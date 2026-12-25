@@ -10,7 +10,10 @@ class QuoteService:
             self._tariff_version = self.tariffs._version
         route = (zone, weight, service)
         if route not in self._recent:
-            self._recent[route] = self.tariffs.calculate(zone, weight, service)
+            base = self.tariffs.calculate(zone, weight, service)
+            if weight >= 10:
+                base = base * 9 // 10
+            self._recent[route] = base
         return self._recent[route]
 
     def refresh(self):

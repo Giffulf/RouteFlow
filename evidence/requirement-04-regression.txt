@@ -1,0 +1,22 @@
+test_incident_01_different_delivery_types_same_zone_weight (test_incident_01.IncidentRF01Tests.test_incident_01_different_delivery_types_same_zone_weight) ... ok
+test_incident_02_stale_quote_after_tariff_update (test_incident_02.IncidentRF02Tests.test_incident_02_stale_quote_after_tariff_update) ... ok
+test_incident_03_receipt_amount_changes_after_tariff_update (test_incident_03.IncidentRF03Tests.test_incident_03_receipt_amount_changes_after_tariff_update) ... ok
+test_confirmed_booking_stores_discounted_amount (test_requirement_04.RequirementRF04Tests.test_confirmed_booking_stores_discounted_amount) ... ok
+test_discount_above_threshold (test_requirement_04.RequirementRF04Tests.test_discount_above_threshold) ... ok
+test_discount_at_threshold (test_requirement_04.RequirementRF04Tests.test_discount_at_threshold) ... ok
+test_discount_for_express_delivery (test_requirement_04.RequirementRF04Tests.test_discount_for_express_delivery) ... ok
+test_discount_for_south_zone (test_requirement_04.RequirementRF04Tests.test_discount_for_south_zone) ... ok
+test_discount_rounding_down (test_requirement_04.RequirementRF04Tests.test_discount_rounding_down) ... ok
+test_invalid_weight_still_rejected (test_requirement_04.RequirementRF04Tests.test_invalid_weight_still_rejected) ... ok
+test_new_booking_uses_updated_tariff_and_discount (test_requirement_04.RequirementRF04Tests.test_new_booking_uses_updated_tariff_and_discount) ... ok
+test_no_discount_below_threshold (test_requirement_04.RequirementRF04Tests.test_no_discount_below_threshold) ... ok
+test_receipt_preserves_discount_after_tariff_update (test_requirement_04.RequirementRF04Tests.test_receipt_preserves_discount_after_tariff_update) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.001s
+
+OK

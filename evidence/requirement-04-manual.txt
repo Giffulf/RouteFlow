@@ -1,0 +1,32 @@
+Manual verification scenario for RF-04 weight discount
+=======================================================
+
+Step 1: Create application and confirm north/10kg/standard at tariff 100
+Old booking amount: 900
+Expected: 900 (100 * 10 * 1 * 0.9 = 900, discount applied)
+Result: PASS
+
+Step 2: Update tariff north to 150
+Tariff updated successfully.
+
+Step 3: Get receipt for old order (confirmation at tariff 100)
+Old receipt amount: 900
+Expected: 900 (amount fixed at confirmation time)
+Result: PASS
+
+Step 4: Create new booking north/10kg/standard at tariff 150
+New booking amount: 1350
+Expected: 1350 (150 * 10 * 1 * 0.9 = 1350, discount applied)
+Result: PASS
+
+Step 5: Check weight 9kg below threshold (tariff = 100)
+Weight 9kg quote: 900
+Expected: 900 (100 * 9 * 1 = 900, no discount below 10kg)
+Result: PASS
+
+Step 6: Check weight 9kg after tariff update to 150
+Weight 9kg quote at tariff 150: 1350
+Expected: 1350 (150 * 9 * 1 = 1350, no discount below 10kg)
+Result: PASS
+
+All manual checks PASSED.
