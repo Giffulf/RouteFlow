@@ -1,0 +1,32 @@
+python : test_incident_01_different_delivery_types_same_zone_weight (test_incident_01.IncidentRF01Tests.test_incident_01_different_
+delivery_types_same_zone_weight) ... FAIL
+строка:1 знак:72
++ ... ow_python'; python -m unittest discover -s tests -p test_incident_01. ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (test_incident_0...eight) ... FAIL:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+======================================================================
+FAIL: test_incident_01_different_delivery_types_same_zone_weight (test_incident_01.IncidentRF01Tests.test_incident_01_different_del
+ivery_types_same_zone_weight)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_incident_01.py", line 18, in test_incident_01_d
+ifferent_delivery_types_same_zone_weight
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        express,
+        ^^^^^^^^
+        400,
+        ^^^^
+        "╤ЄюшьюёЄ№ ¤ъёяЁхёё-фюёЄртъш north/2 ъу фюыцэр с√Є№ 400 (100 * 2 * 2)",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: 200 != 400 : ╤ЄюшьюёЄ№ ¤ъёяЁхёё-фюёЄртъш north/2 ъу фюыцэр с√Є№ 400 (100 * 2 * 2)
+
+----------------------------------------------------------------------
+Ran 1 test in 0.025s
+
+FAILED (failures=1)
