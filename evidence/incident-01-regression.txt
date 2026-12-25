@@ -1,0 +1,10 @@
+test_incident_01_different_delivery_types_same_zone_weight (test_incident_01.IncidentRF01Tests.test_incident_01_different_delivery_types_same_zone_weight) ... ok
+test_dispatch (test_smoke.RouteTests.test_dispatch) ... ok
+test_express (test_smoke.RouteTests.test_express) ... ok
+test_receipt (test_smoke.RouteTests.test_receipt) ... ok
+test_standard (test_smoke.RouteTests.test_standard) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

@@ -1,0 +1,6 @@
+test_incident_01_different_delivery_types_same_zone_weight (test_incident_01.IncidentRF01Tests.test_incident_01_different_delivery_types_same_zone_weight) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
