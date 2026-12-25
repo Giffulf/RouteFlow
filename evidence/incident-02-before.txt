@@ -1,0 +1,23 @@
+test_incident_02_stale_quote_after_tariff_update (test_incident_02.IncidentRF02Tests.test_incident_02_stale_quote_after_tariff_update) ... FAIL
+
+======================================================================
+FAIL: test_incident_02_stale_quote_after_tariff_update (test_incident_02.IncidentRF02Tests.test_incident_02_stale_quote_after_tariff_update)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Giffulf\Desktop\01_routeflow_python\01_routeflow_python\tests\test_incident_02.py", line 27, in test_incident_02_stale_quote_after_tariff_update
+    self.assertEqual(
+    ~~~~~~~~~~~~~~~~^
+        updated,
+        ^^^^^^^^
+        300,
+        ^^^^
+        "����� ���������� ������ north �� 150 ��������� north/2 �� standard ������ ���� 300",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+AssertionError: 200 != 300 : ����� ���������� ������ north �� 150 ��������� north/2 �� standard ������ ���� 300
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)
