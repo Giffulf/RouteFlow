@@ -1,0 +1,6 @@
+test_incident_03_receipt_amount_changes_after_tariff_update (test_incident_03.IncidentRF03Tests.test_incident_03_receipt_amount_changes_after_tariff_update) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK
